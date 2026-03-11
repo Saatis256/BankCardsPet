@@ -1,0 +1,25 @@
+spring:
+  datasource:
+    url: jdbc:h2:mem:testdb
+    driver-class-name: org.h2.Driver
+    username: sa
+    password:
+  
+  jpa:
+    hibernate:
+      ddl-auto: create-drop
+    show-sql: true
+  
+  liquibase:
+    enabled: false
+
+jwt:
+  secret: testSecretKeyForJWTTokenGeneration1234567890
+  expiration: 3600000
+
+encryption:
+  secret-key: TestEncryptionKey12345678901234567890
+
+logging:
+  level:
+    com.example.bankcards: DEBUG
